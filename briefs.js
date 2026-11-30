@@ -1,5 +1,67 @@
 window.BRIEFS = [
   {
+    "date": "2026-11-30",
+    "summary": "Monday month-end watch: a November 29 metro data refresh shows a smaller residential permitting pipeline; national purchase mortgage APR is steady this morning. No new DMAAR monthly release was found.",
+    "sections": [
+      {
+        "title": "Local housing — month-end data watch",
+        "body": "DMAAR's historical monthly index still ends at October 2026, whose report was published November 16. November figures are not yet verified. A separate Des Moines–West Des Moines metro profile updated November 29 reports a 2.4% annual increase in the FHFA all-transactions house price index through Q3. This is a third-party presentation of a metro index, not a DMAAR median sale price or a valuation of an individual home. For Clive, Waukee and West Des Moines clients, use matched recent closed sales and current competition rather than applying the index directly to a property.",
+        "links": [
+          [
+            "DMAAR — November 16 report",
+            "https://www.dmaar.com/news/blog/"
+          ],
+          [
+            "DMAAR monthly archive — checked November 30",
+            "https://www.dmaar.com/news/housing-stats/historical-monthly-housing-statistics"
+          ],
+          [
+            "The Portal metro profile — November 29 update",
+            "https://www.fidelisfirst.com/markets/des-moines-ia"
+          ]
+        ]
+      },
+      {
+        "title": "Development and economy — residential pipeline",
+        "body": "The November 29 metro profile reports permits for 4,045 housing units in January–October, 27% fewer than the same period of 2025. It also reports October payroll employment of approximately 412,000, up 0.4% annually. These are metro-wide third-party indicators, not individual city totals. Permits do not equal completions or homes available for purchase. Buyers comparing new construction with resale should ask builders about actual completion dates and incentives; sellers should compare only genuinely competing inventory. No newer specific municipal development announcement was verified this morning.",
+        "links": [
+          [
+            "The Portal — November 29, 2026",
+            "https://www.fidelisfirst.com/markets/des-moines-ia"
+          ]
+        ]
+      },
+      {
+        "title": "Financing — national purchase rates",
+        "body": "NerdWallet's November 30 update at 6:33 a.m. Eastern reports a national 30-year fixed mortgage average of 7.14% APR, unchanged from the prior day and five basis points above a week earlier. This is a national survey, not an Iowa quote or a note rate. Obtain updated lender estimates before changing a buyer's search ceiling; compare points, cash to close and lock terms rather than APR alone.",
+        "links": [
+          [
+            "NerdWallet — November 30, 2026",
+            "https://www.nerdwallet.com/mortgages/mortgage-rates/30-year-fixed"
+          ]
+        ]
+      },
+      {
+        "title": "Iowa assistance and regulatory watch",
+        "body": "IFA's bulletin index lists December homeownership and lender training opportunities announced November 20. This is a previously announced resource, not a new program change. Its June 9 eligibility table lists a $692,000 purchase limit and $171,360 statewide income limit for Homes for Iowans; FirstHome limits depend on location and household size. Confirm current program terms with a participating lender. No new Iowa real estate regulatory change was verified in today's search.",
+        "links": [
+          [
+            "IFA bulletins — November 20 training notice",
+            "https://opportunityiowa.gov/housing/homeownership-programs/homeownership-resources/bulletins"
+          ],
+          [
+            "IFA eligibility limits — effective June 9, 2026",
+            "https://opportunityiowa.gov/media/8446/download?inline="
+          ]
+        ]
+      }
+    ],
+    "lesson": {
+      "title": "Compare builder incentives using a break-even calculation",
+      "body": "Take a hypothetical $320,000 loan. Ask a lender to compare two otherwise identical fixed-rate offers, one with no points and another costing $3,200 upfront and saving $80 per month in principal and interest. The simple break-even is 40 months. Compare expected holding periods of 24 and 60 months, then account for any differences in other fees, remaining principal and who pays the points. Use actual Loan Estimates before recommending an incentive. Practice explaining why a lower advertised rate is not automatically the better deal."
+    }
+  },
+  {
     "date": "2026-11-27",
     "summary": "Post-Thanksgiving briefing: a recent metro commercial permit review, Iowa financing indicators and a practical look at deferred down payment assistance. No new DMAAR release was located.",
     "sections": [
