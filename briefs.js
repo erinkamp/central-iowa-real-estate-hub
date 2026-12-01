@@ -1,5 +1,71 @@
 window.BRIEFS = [
   {
+    "date": "2026-12-01",
+    "summary": "December opens with updated Iowa and national mortgage readings. November DMAAR figures are not yet published in the association’s archive; no fresh municipal development announcement was verified.",
+    "sections": [
+      {
+        "title": "Local housing — November reporting watch",
+        "body": "DMAAR’s archive still ends in October. Its statistics page says monthly releases typically arrive in the second week. For a preliminary November snapshot, run a live MLS search for closed sales and pending contracts in Clive, Waukee and West Des Moines, separating resale from new construction. Label the extraction date and avoid treating preliminary counts as official DMAAR totals.",
+        "links": [
+          [
+            "DMAAR monthly archive — checked December 1, 2026",
+            "https://www.dmaar.com/news/housing-stats/historical-monthly-housing-statistics"
+          ],
+          [
+            "DMAAR release schedule — checked December 1",
+            "https://www.dmaar.com/news/housing-stats"
+          ]
+        ]
+      },
+      {
+        "title": "Development and economy — western suburbs watch",
+        "body": "No new municipal development announcement was verified this morning. A previously reported November 10 West Des Moines project, Trail West, remains a useful follow-up: Axios described an initial 130 single-family lots, with first lots anticipated in fall 2027. This is a planned development, not current available inventory. Confirm approvals and actual lot release dates before advising clients; do not count future lots as immediate competition for sellers.",
+        "links": [
+          [
+            "Axios Des Moines — November 10, 2026 (background, not new today)",
+            "https://www.axios.com/local/des-moines/2026/11/10/west-des-moines-housing-development-could-bring-2-200-homes"
+          ]
+        ]
+      },
+      {
+        "title": "Financing — Iowa and national readings",
+        "body": "Zillow’s Iowa historical series reports a November 30 average of 7.47% for 30-year fixed mortgages, compared with 7.44% November 28. Separately, Fortune’s December 1 report using Mortgage Research Center data puts the national conforming 30-year average at 7.168%, versus 7.125% in its previous report. Different samples prevent a direct geographic premium comparison. Request same-day quotes with identical loan amounts, points and lock periods; buyers should revisit payment ceilings before making offers.",
+        "links": [
+          [
+            "Zillow Iowa — November 30 observation, December 1 page update",
+            "https://www.zillow.com/homeloans/mortgage-rates/iowa/"
+          ],
+          [
+            "Fortune/MRC — December 1, 2026, 3:01 a.m. Eastern",
+            "https://fortune.com/article/current-mortgage-rates-12-01-2026/"
+          ]
+        ]
+      },
+      {
+        "title": "Iowa assistance and regulatory watch",
+        "body": "No newer homeownership bulletin was identified after the November 20 training notice. The state’s existing professional resources include an eligibility tool, program rate tool and 2026 program parameters. Use these with a participating lender to screen buyers before assuming assistance is available. No new statewide real estate rule was verified today; the DIAL board-action index is a separate enforcement resource, not evidence of a rule change.",
+        "links": [
+          [
+            "IFA bulletin index — checked December 1",
+            "https://opportunityiowa.gov/housing/homeownership-programs/homeownership-resources/bulletins"
+          ],
+          [
+            "IFA professional resources — checked December 1",
+            "https://opportunityiowa.gov/housing/homeownership-programs/homeownership-resources"
+          ],
+          [
+            "DIAL board actions — checked December 1",
+            "https://dial.iowa.gov/i-need/board-actions"
+          ]
+        ]
+      }
+    ],
+    "lesson": {
+      "title": "Measure the cost of a delayed closing",
+      "body": "For a hypothetical $350,000 listing, compare two otherwise similar offers closing 30 and 60 days from now. Assume $2,100 in monthly seller carrying costs, including interest, taxes, insurance and utilities. The extra month costs approximately $2,100 under these assumptions. Compare net proceeds, financing certainty, possession needs and contingencies rather than price alone. Ask your seller which timing risks matter most and document their preferences."
+    }
+  },
+  {
     "date": "2026-11-30",
     "summary": "Monday month-end watch: a November 29 metro data refresh shows a smaller residential permitting pipeline; national purchase mortgage APR is steady this morning. No new DMAAR monthly release was found.",
     "sections": [
