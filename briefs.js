@@ -1,5 +1,63 @@
 window.BRIEFS = [
   {
+    "date": "2026-12-02",
+    "summary": "Trail West moves from planning to construction in southwest West Des Moines. National mortgage rates rise; November DMAAR statistics remain unpublished in the public archive.",
+    "sections": [
+      {
+        "title": "Local housing — Trail West breaks ground",
+        "body": "KCCI reported December 1 that construction has begun on the $1.2 billion Trail West development near Grand Prairie Parkway and Booneville Road. Plans encompass more than 2,000 homes across a projected 10–12-year buildout, with multiple housing types and commercial space. This is a new construction milestone, not a release of finished homes. Buyers should confirm lot availability, completion dates and actual builder pricing; sellers should compare against completed or genuinely available competing homes rather than the entire future development.",
+        "links": [
+          [
+            "KCCI — December 1, 2026, 6:30 p.m. Central",
+            "https://www.kcci.com/article/construction-begins-on-12b-trail-west-housing-development-in-west-des-moines/74580420"
+          ]
+        ]
+      },
+      {
+        "title": "DMAAR — November release watch",
+        "body": "The public monthly archive still lists October 2026 as its newest edition. No November release was verified this morning. For a current pricing consultation, pull comparable closed and pending properties from the same neighborhood, price band and property type; avoid extrapolating a metro-wide trend from a small local sample.",
+        "links": [
+          [
+            "DMAAR historical monthly statistics — checked December 2, 2026",
+            "https://www.dmaar.com/news/housing-stats/historical-monthly-housing-statistics"
+          ]
+        ]
+      },
+      {
+        "title": "Financing — national rates rise",
+        "body": "Mortgage Research Center data reported by Fortune this morning put the national 30-year conforming fixed average at 7.259%, versus 7.131% a week earlier. National FHA and VA averages were 6.642% and 6.776%, respectively. These are not Iowa-specific quotes or APRs. Compare mortgage insurance, upfront fees, eligibility and cash to close before recommending that a buyer discuss a different loan type with their lender. Sellers should reassess the payment sensitivity of their target price band.",
+        "links": [
+          [
+            "Fortune/Mortgage Research Center — December 2, 2026, 3:01 a.m. Eastern",
+            "https://fortune.com/article/current-mortgage-rates-12-02-2026/"
+          ]
+        ]
+      },
+      {
+        "title": "Iowa assistance and regulatory watch",
+        "body": "The November 20 Iowa Finance Authority bulletin announces a FirstHome training session for participating lenders tomorrow, December 3, from 2 to 3 p.m. It covers eligibility, requirements and down payment assistance reimbursement. Ask your lender partner to confirm current program requirements for any prospective buyer before drafting an offer. No newer bulletin or new statewide real estate rule was verified this morning; the board-action index is an enforcement resource, not a rulemaking register.",
+        "links": [
+          [
+            "IFA training announcement — November 20, 2026",
+            "https://opportunityiowa.gov/media/9046/download?inline="
+          ],
+          [
+            "IFA bulletin index — checked December 2, 2026",
+            "https://opportunityiowa.gov/housing/homeownership-programs/homeownership-resources/bulletins"
+          ],
+          [
+            "Iowa DIAL board actions — checked December 2, 2026",
+            "https://dial.iowa.gov/i-need/board-actions"
+          ]
+        ]
+      }
+    ],
+    "lesson": {
+      "title": "Build a phased-development competition map",
+      "body": "Choose a southwest West Des Moines listing and make three columns: completed homes available now, homes under construction with verified delivery dates, and future planned lots. Use MLS and builder confirmations to populate the first two columns; use municipal planning records for the third. Record asking price, finished square footage, incentives and expected possession. Explain to a seller why only genuinely substitutable homes belong in the immediate pricing comparison, while future phases inform longer-term monitoring."
+    }
+  },
+  {
     "date": "2026-12-01",
     "summary": "December opens with updated Iowa and national mortgage readings. November DMAAR figures are not yet published in the association’s archive; no fresh municipal development announcement was verified.",
     "sections": [
