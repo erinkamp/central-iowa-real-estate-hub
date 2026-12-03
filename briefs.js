@@ -1,5 +1,67 @@
 window.BRIEFS = [
   {
+    "date": "2026-12-03",
+    "summary": "West Des Moines hotel investment makes news; national mortgage rates edge higher. No new November DMAAR report was located.",
+    "sections": [
+      {
+        "title": "Local housing — official release watch",
+        "body": "October remains the latest month in DMAAR’s public archive. The association normally publishes in the second week of the month. No fresh local residential market release was verified this morning. For December listing consultations, separate new construction from resale and compare current active competition with recent pending and closed transactions in the same price band.",
+        "links": [
+          [
+            "DMAAR monthly archive — checked December 3, 2026",
+            "https://www.dmaar.com/news/housing-stats/historical-monthly-housing-statistics"
+          ],
+          [
+            "DMAAR release schedule — checked December 3",
+            "https://www.dmaar.com/news/housing-stats"
+          ]
+        ]
+      },
+      {
+        "title": "Development and economy — West Des Moines hotel sale",
+        "body": "Business Record reported December 2 that a regional buyer acquired the Sheraton at 1800 50th Street, with a renovation program planned. The 285-room hotel’s sale price and buyer identity were not disclosed, and the publication reported that the transaction had not yet been recorded. This is commercial investment news, not evidence of rising residential values. For nearby clients, distinguish confirmed existing amenities from proposed improvements and avoid promising a completion date.",
+        "links": [
+          [
+            "Business Record — December 2, 2026",
+            "https://www.businessrecord.com/sheraton-hotel-in-west-des-moines-sold/"
+          ]
+        ]
+      },
+      {
+        "title": "Financing — national rate movement",
+        "body": "Fortune’s December 3 report, using Mortgage Research Center data, places the national average conforming 30-year fixed rate at 7.305%, compared with 7.259% in its December 2 report. These are national interest-rate observations, not Iowa lender quotes or APRs. Ask lenders to refresh payment estimates before buyers submit offers; sellers can discuss whether a concession would help payment-sensitive prospects, subject to lender limits.",
+        "links": [
+          [
+            "Fortune/MRC — December 3, 2026, 3:01 a.m. Eastern",
+            "https://fortune.com/article/current-mortgage-rates-12-03-2026/"
+          ],
+          [
+            "Fortune/MRC — December 2, 2026",
+            "https://fortune.com/article/current-mortgage-rates-12-02-2026/"
+          ]
+        ]
+      },
+      {
+        "title": "Iowa assistance and regulatory watch",
+        "body": "The state homeownership bulletin index still lists November 20 as its latest notice. No new assistance bulletin was located. The official Iowa Administrative Bulletin index lists November 25 as the latest edition; no new real estate rule was verified this morning. The index alone does not establish that no rules have changed. Confirm assistance eligibility with a participating lender and consult the actual rule text and broker guidance for compliance questions.",
+        "links": [
+          [
+            "Iowa homeownership bulletins — checked December 3, 2026",
+            "https://opportunityiowa.gov/housing/homeownership-programs/homeownership-resources/bulletins"
+          ],
+          [
+            "Iowa Administrative Bulletin — November 25, 2026 edition index",
+            "https://www.legis.iowa.gov/law/administrativeRules/bulletinSupplementListings"
+          ]
+        ]
+      }
+    ],
+    "lesson": {
+      "title": "Practice a rate-lock sensitivity conversation",
+      "body": "Use a hypothetical $300,000, 30-year fixed loan. At 7.25%, monthly principal and interest is approximately $2,047; at 7.50%, it is approximately $2,098. The difference is about $51 monthly, excluding taxes, insurance, mortgage insurance and fees. Ask a lender for a comparable locked and floating quote, including points, expiration and extension costs. Practice explaining the difference between preapproval and a rate lock without promising future rates."
+    }
+  },
+  {
     "date": "2026-12-02",
     "summary": "Trail West moves from planning to construction in southwest West Des Moines. National mortgage rates rise; November DMAAR statistics remain unpublished in the public archive.",
     "sections": [
