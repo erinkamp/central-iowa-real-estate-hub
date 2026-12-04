@@ -1,5 +1,73 @@
 window.BRIEFS = [
   {
+    "date": "2026-12-04",
+    "summary": "Iowa awards new affordable housing grants, the Greater Des Moines Partnership outlines its 2027 agenda, and Freddie Mac reports steady weekly mortgage rates. November DMAAR statistics remain pending.",
+    "sections": [
+      {
+        "title": "Local housing — affordable housing investment",
+        "body": "On December 2, the Iowa Finance Authority announced more than $10.5 million for 27 local housing trust funds covering every Iowa county. The agency estimates 2,062 households will benefit statewide. Eligible uses include housing rehabilitation, development and homeownership support. Polk County’s trust fund participated in the announcement. These are awards to organizations, not automatic grants to individual buyers or new listings. Ask the local administering organization about application windows and eligible addresses before including assistance in a buyer’s financing plan.",
+        "links": [
+          [
+            "IFA announcement — December 2, 2026",
+            "https://opportunityiowa.gov/press-release/2026-12-02/iowa-finance-authority-awards-more-105-million-advance-affordable-housing-statewide"
+          ]
+        ]
+      },
+      {
+        "title": "DMAAR — release watch",
+        "body": "October remains the newest month in the association’s public archive as of this morning. No November report was verified. For weekend showings, compare active and pending homes within the same municipality, price range and construction category; label any live MLS analysis as preliminary rather than official monthly statistics.",
+        "links": [
+          [
+            "DMAAR archive — checked December 4, 2026",
+            "https://www.dmaar.com/news/housing-stats/historical-monthly-housing-statistics"
+          ]
+        ]
+      },
+      {
+        "title": "Regional economy — 2027 policy priorities",
+        "body": "At its December 2 breakfast in West Des Moines, the Greater Des Moines Partnership announced priorities covering business growth, workforce development and community investment. Its policy agenda advocates expanding workforce housing tax credits and funding for down payment and closing-cost programs. These are advocacy positions, not enacted changes or guaranteed funding. Monitor actual bills and municipal approvals before incorporating potential incentives into client advice.",
+        "links": [
+          [
+            "Greater Des Moines Partnership — December 2, 2026",
+            "https://www.dsmpartnership.com/stories/partnership-unveils-2027-state-policy-priorities"
+          ],
+          [
+            "2027 policy agenda — released December 2, 2026",
+            "https://www.dsmpartnership.com/filesimages/2026/PDF/2027%20State%20Legislative%20and%20Public%20Policy%20Booklet.pdf#page=10"
+          ]
+        ]
+      },
+      {
+        "title": "Financing — weekly national benchmark",
+        "body": "Freddie Mac’s December 3 survey puts the national 30-year fixed average at 7.21%, unchanged from the prior week, versus 6.19% a year earlier. The 15-year average declined from 6.54% to 6.50%. These are national conventional purchase benchmarks, not local lender quotes. Buyers should compare actual payment and cash requirements; sellers can ask their agent and lender partners to model concessions against a price reduction without assuming future refinancing.",
+        "links": [
+          [
+            "Freddie Mac release — December 3, 2026",
+            "https://www.globenewswire.com/news-release/2026/12/03/3415130/0/en/mortgage-rates-hold-steady-at-7-21.html"
+          ]
+        ]
+      },
+      {
+        "title": "Buyer assistance and regulatory watch",
+        "body": "The state homeownership bulletin index still lists November 20 as its latest notice. No new buyer-program bulletin or statewide real estate rule was verified in today’s review. The new housing trust fund awards above are distinct from lender-administered down payment assistance. Confirm current eligibility and funding with the administering organization or participating lender; consult actual rule text and broker guidance for compliance.",
+        "links": [
+          [
+            "Homeownership bulletins — checked December 4, 2026",
+            "https://opportunityiowa.gov/housing/homeownership-programs/homeownership-resources/bulletins"
+          ],
+          [
+            "Iowa Administrative Bulletin index — checked December 4, 2026",
+            "https://www.legis.iowa.gov/law/administrativeRules/bulletinSupplementListings"
+          ]
+        ]
+      }
+    ],
+    "lesson": {
+      "title": "Separate a funding announcement from buyer eligibility",
+      "body": "Choose a hypothetical first-time buyer in Polk or Dallas County. Create a three-column worksheet for lender-administered assistance, local housing trust fund programs and seller concessions. For each, identify the administrator, eligible property location, income requirements, available funding, repayment terms and whether it can be combined with other assistance. Mark unknowns for confirmation. Practice explaining that an announced grant pool does not guarantee an individual award. Obtain written lender confirmation before drafting financing-dependent terms."
+    }
+  },
+  {
     "date": "2026-12-03",
     "summary": "West Des Moines hotel investment makes news; national mortgage rates edge higher. No new November DMAAR report was located.",
     "sections": [
