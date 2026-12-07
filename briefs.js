@@ -1,5 +1,71 @@
 window.BRIEFS = [
   {
+    "date": "2026-12-07",
+    "summary": "Des Moines considers revised stadium-district agreements today; Iowa's lender bulletin flags rental-income underwriting changes, and disaster housing assistance rules took effect last week. November DMAAR figures remain unverified.",
+    "sections": [
+      {
+        "title": "Local housing — DMAAR release watch",
+        "body": "October remains the latest month listed in DMAAR's public historical archive. The association generally releases monthly statistics during the second week of the month. No November release was verified this morning. For current buyer and seller consultations in Clive, Waukee and West Des Moines, use a fresh MLS snapshot of comparable active, pending and closed properties, rather than extrapolating October's metro-wide results.",
+        "links": [
+          [
+            "DMAAR historical archive — checked December 7, 2026",
+            "https://www.dmaar.com/news/housing-stats/historical-monthly-housing-statistics"
+          ],
+          [
+            "DMAAR publication schedule — checked December 7, 2026",
+            "https://www.dmaar.com/news/housing-stats"
+          ]
+        ]
+      },
+      {
+        "title": "Development and economy — downtown decision today",
+        "body": "Des Moines City Council is scheduled to consider revised agreements for private redevelopment around the planned soccer stadium today. The proposal includes property transactions and incentives for surrounding commercial and hospitality projects. A public hearing is scheduled for 5 p.m. The vote is not confirmation that construction or future amenities are complete. For downtown buyers and sellers, distinguish existing neighborhood amenities from proposed improvements and check the final council action before updating marketing materials.",
+        "links": [
+          [
+            "KCCI — December 4, 2026",
+            "https://www.kcci.com/article/des-moines-soccer-stadium-development-project-krause-vote/74617711"
+          ],
+          [
+            "Axios Des Moines — December 4, 2026",
+            "https://www.axios.com/local/des-moines/2026/12/04/des-moines-krause-soccer-stadium-district-tax-rebates"
+          ]
+        ]
+      },
+      {
+        "title": "Financing — rental income documentation",
+        "body": "A December 4 Iowa Finance Authority bulletin reports that Fannie Mae rental-income requirements changed effective December 1. Its master servicer is offering virtual underwriting training December 16, 11 a.m. to noon, covering lease and rental-income evidence and appraisal documentation. Buyers relying on income from a duplex or another rental property should have their lender confirm qualifying income before making an offer. National rate context, not a new release: Freddie Mac's December 3 benchmark remains 7.21% for a 30-year fixed loan; obtain actual local quotes.",
+        "links": [
+          [
+            "IFA homeownership bulletin — December 4, 2026",
+            "https://opportunityiowa.gov/housing/homeownership-programs/homeownership-resources/bulletins"
+          ],
+          [
+            "Freddie Mac — December 3, 2026",
+            "https://www.freddiemac.com/pmms?stream=top"
+          ]
+        ]
+      },
+      {
+        "title": "Iowa assistance and regulation — disaster recovery",
+        "body": "Iowa Finance Authority's disaster recovery housing assistance rule, ARC 0695D, became effective December 2. The official rule permits qualifying homeowners to receive up to $50,000 for eligible purposes, subject to program limits; down payment assistance is also capped at 25% of the purchase price plus allowable repairs, or $50,000, whichever is lower, and may be reduced by other disaster compensation. This is targeted disaster assistance, not a general first-time buyer grant or confirmation of available funding. Verify eligibility and application availability with the administering agency. No new real estate licensing rule was verified in today's review.",
+        "links": [
+          [
+            "Iowa Administrative Code supplement — October 28, 2026; effective December 2",
+            "https://www.legis.iowa.gov/docs/aco/supplement/10-28-2026.pdf#page=20"
+          ],
+          [
+            "Iowa real estate licensing rules — checked December 7, 2026",
+            "https://dial.iowa.gov/iowa-rules-laws"
+          ]
+        ]
+      }
+    ],
+    "lesson": {
+      "title": "Preapproval audit for a duplex buyer",
+      "body": "Imagine a buyer wants to occupy one unit of a duplex and rent the other. Before showing properties, ask the lender whether projected rent can qualify, what lease or market-rent documentation is needed, whether the buyer's rental history matters, and how vacancy or expenses are treated. Record the lender-confirmed qualifying payment and cash-to-close limit. Compare that with the buyer's own budget, which should include maintenance and vacancy reserves. Do not promise that advertised rent will qualify dollar for dollar."
+    }
+  },
+  {
     "date": "2026-12-04",
     "summary": "Iowa awards new affordable housing grants, the Greater Des Moines Partnership outlines its 2027 agenda, and Freddie Mac reports steady weekly mortgage rates. November DMAAR statistics remain pending.",
     "sections": [
