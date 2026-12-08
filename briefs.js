@@ -1,5 +1,81 @@
 window.BRIEFS = [
   {
+    "date": "2026-12-08",
+    "summary": "Des Moines council advances stadium district; Waukee development agenda includes new plats; national daily mortgage index edges lower. November DMAAR release remains unverified.",
+    "sections": [
+      {
+        "title": "Local housing — DMAAR release watch",
+        "body": "DMAAR's public blog still identifies October as its latest published monthly analysis, dated November 16. No November release was verified this morning. For a December listing consultation, pull current competing inventory and recent pending transactions in the property's immediate market; do not present October figures as new November results.",
+        "links": [
+          [
+            "DMAAR blog — checked December 8, 2026",
+            "https://www.dmaar.com/news/blog/"
+          ],
+          [
+            "DMAAR archive — checked December 8, 2026",
+            "https://www.dmaar.com/news/housing-stats/historical-monthly-housing-statistics"
+          ]
+        ]
+      },
+      {
+        "title": "Des Moines — stadium agreement advances",
+        "body": "The council voted 6–1 on December 7 to advance the revised soccer stadium development plan. The land agreement provides a March 31, 2030 construction deadline, with a possible extension to 2032. This is a substantive update to yesterday's scheduled vote, not a completed amenity. Downtown agents should distinguish the stadium itself from the broader commercial development and avoid pricing in an assumed completion date.",
+        "links": [
+          [
+            "KCCI — December 7, 2026",
+            "https://www.kcci.com/article/des-moines-gives-initial-approval-to-proposed-500-million-soccer-stadium-project/74635495"
+          ],
+          [
+            "Des Moines Register via AOL — December 7, 2026 Central time",
+            "https://www.aol.com/articles/des-moines-city-council-approves-003502000.html"
+          ]
+        ]
+      },
+      {
+        "title": "Waukee — development pipeline",
+        "body": "The December 7 council agenda included a revised Towne Center development agreement, plat and site plan items for Kee East Plat 1, and a final plat for Ashworth North Plat 4. Final votes were not verified this morning. Buyers considering nearby new construction should ask about approved infrastructure, actual lot availability and builder timelines rather than assuming a plat translates into immediate inventory.",
+        "links": [
+          [
+            "Iowa Record agenda summary — December 5, 2026",
+            "https://iowarecord.org/waukee/meetings/2026-12-07-waukee-council-weighs-amended-towne-center-deal-monday-plus-plats-parking-rules--157cf761-0f3e-48dc-b355-a06083eeb3c3"
+          ]
+        ]
+      },
+      {
+        "title": "Financing — national daily benchmark",
+        "body": "Mortgage News Daily's December 7 closing index put the 30-year fixed rate at 7.35%, down 0.02 percentage points on the day. This is a national daily index, not a Des Moines quote or a new Freddie Mac weekly survey. With economic releases due this week, ask lenders to refresh quotes and explain lock expiration and extension costs before setting closing dates.",
+        "links": [
+          [
+            "Mortgage News Daily — December 7, 2026",
+            "https://www.mortgagenewsdaily.com/markets/mortgage-rates-12072026"
+          ]
+        ]
+      },
+      {
+        "title": "Iowa assistance and licensing watch",
+        "body": "No new buyer-assistance bulletin or licensing change was verified for this edition. Iowa's enacted SF 2472 includes first-time homebuyer provisions and multiple effective dates; it is not a new December enactment. Before advising a buyer about 2027 benefits, confirm the applicable provision, implementation guidance and eligibility rather than assuming every provision begins January 1.",
+        "links": [
+          [
+            "Iowa Legislature SF 2472 history — checked December 8, 2026",
+            "https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=SF2472&enhanced=false&ga=91"
+          ],
+          [
+            "State homeownership bulletins — checked December 8, 2026",
+            "https://opportunityiowa.gov/housing/homeownership-programs/homeownership-resources/bulletins"
+          ],
+          [
+            "Iowa licensing rules — checked December 8, 2026",
+            "https://dial.iowa.gov/iowa-rules-laws"
+          ]
+        ]
+      }
+    ],
+    "lesson": {
+      "title": "Rate-lock and closing-date audit",
+      "body": "Take a hypothetical offer with a 45-day closing. Ask a lender for comparable 30-, 45- and 60-day lock quotes on the same loan, including points, extension fees and float-down terms. Identify who would bear an extension cost if closing slips. Compare the financing deadlines with appraisal, title and inspection milestones. Explain the tradeoff to the buyer without predicting rates; confirm any contractual allocation with your broker."
+    }
+  },
+  {
     "date": "2026-12-07",
     "summary": "Des Moines considers revised stadium-district agreements today; Iowa's lender bulletin flags rental-income underwriting changes, and disaster housing assistance rules took effect last week. November DMAAR figures remain unverified.",
     "sections": [
