@@ -1,5 +1,85 @@
 window.BRIEFS = [
   {
+    "date": "2026-12-09",
+    "summary": "West Des Moines and Urbandale supportive housing funding request, West Des Moines fire station investment, and fresh Iowa mortgage benchmarks. November DMAAR statistics remain unverified.",
+    "sections": [
+      {
+        "title": "Local housing — supportive housing funding request",
+        "body": "Greater Des Moines Supportive Housing is requesting $3 million from Polk County toward a $29 million project converting two former extended-stay hotels into 193 supportive housing apartments: 89 in West Des Moines and 104 in Urbandale. Business Record reports anticipated occupancy beginning in late 2027. The request is not an award, and the apartments are not for-sale inventory. For agents, distinguish targeted supportive housing from conventional rental and ownership supply; do not assume an effect on nearby home values.",
+        "links": [
+          [
+            "Business Record — December 8, 2026",
+            "https://www.businessrecord.com/nonprofit-seeks-3m-from-polk-county-for-supportive-housing-projects/"
+          ]
+        ]
+      },
+      {
+        "title": "DMAAR — monthly release watch",
+        "body": "October remains the latest monthly analysis located in DMAAR's public blog, published November 16. No November release was verified. For current pricing conversations, compare recent closed and pending properties with today's active competition by neighborhood, property type and price band. Avoid presenting the older metro-wide report as a new release.",
+        "links": [
+          [
+            "DMAAR blog — checked December 9, 2026",
+            "https://www.dmaar.com/news/blog/"
+          ],
+          [
+            "DMAAR historical archive — checked December 9, 2026",
+            "https://www.dmaar.com/news/housing-stats/historical-monthly-housing-statistics"
+          ]
+        ]
+      },
+      {
+        "title": "West Des Moines and downtown — infrastructure and redevelopment",
+        "body": "West Des Moines approved an amended Microsoft development arrangement that includes $15 million from the company for replacing a fire station near Valley High School. No demolition start date was announced in the December 8 report. Separately, demolition of downtown Des Moines' Brown Garage complex is underway, with redevelopment marketing expected after demolition finishes in early 2027. A future use has not been established. For buyers, verify construction access and service changes directly with the city; for sellers, distinguish actual infrastructure from proposed amenities in marketing.",
+        "links": [
+          [
+            "KCCI — December 8, 2026",
+            "https://www.kcci.com/article/west-des-moines-fire-station-construction-microsoft-funding-data-centers/74641696"
+          ],
+          [
+            "Axios Des Moines — December 8, 2026",
+            "https://www.axios.com/local/des-moines/2026/12/08/des-moines-brown-garage-demolition"
+          ]
+        ]
+      },
+      {
+        "title": "Financing — Iowa versus national benchmarks",
+        "body": "NerdWallet's early December 9 Iowa reading reports a 7.25% APR for 30-year fixed mortgages, unchanged from the preceding day. Zillow's December 8 Iowa rate series reports 7.47% for 30-year fixed loans. These are different published measures, not interchangeable lender quotes. For national context only, Freddie Mac's December 3 weekly survey was 7.21% for 30-year fixed loans; that is not a new release today. Ask lenders for same-day Loan Estimates with matching loan amount, down payment, lock period and points. Sellers evaluating financing-related concessions should ask whether the buyer can actually use the proposed credit.",
+        "links": [
+          [
+            "NerdWallet Iowa — December 9, 2026",
+            "https://www.nerdwallet.com/mortgages/mortgage-rates/iowa"
+          ],
+          [
+            "Zillow Iowa — December 8, 2026",
+            "https://www.zillow.com/homeloans/mortgage-rates/iowa/"
+          ],
+          [
+            "Freddie Mac — December 3, 2026",
+            "https://www.freddiemac.com/pmms"
+          ]
+        ]
+      },
+      {
+        "title": "Iowa assistance and regulatory watch",
+        "body": "The state homeownership bulletin index still lists December 4 as its newest notice. No newer assistance bulletin or real estate licensing change was verified today. Confirm program availability and eligibility with a participating lender before writing an offer dependent on assistance. The state's licensing rules page links to Iowa Code chapter 543B and administrative rules 193E; consult the applicable current text and broker guidance for compliance questions.",
+        "links": [
+          [
+            "State homeownership bulletins — checked December 9, 2026",
+            "https://opportunityiowa.gov/housing/homeownership-programs/homeownership-resources/bulletins"
+          ],
+          [
+            "Iowa licensing rules — checked December 9, 2026",
+            "https://dial.iowa.gov/iowa-rules-laws"
+          ]
+        ]
+      }
+    ],
+    "lesson": {
+      "title": "Audit two competing Loan Estimates",
+      "body": "Use a hypothetical $300,000 purchase with 10% down. Ask two lenders for comparable 30-year fixed Loan Estimates on the same day. Compare interest rate, APR, origination charges, points, lender credits, mortgage insurance and cash to close. Separate prepaid taxes and insurance from lender-controlled charges. If one quote costs $2,000 more upfront but saves $50 monthly, its simple break-even is 40 months, ignoring time value and other differences. Ask the buyer how long they expect to retain the loan, then document the tradeoff without promising future refinancing."
+    }
+  },
+  {
     "date": "2026-12-08",
     "summary": "Des Moines council advances stadium district; Waukee development agenda includes new plats; national daily mortgage index edges lower. November DMAAR release remains unverified.",
     "sections": [
