@@ -1,5 +1,77 @@
 window.BRIEFS = [
   {
+    "date": "2026-12-10",
+    "summary": "New reporting on Waukee and Johnston apartment sales, Ingersoll housing and Drake-area rezoning; national mortgage rates and an Iowa holiday processing notice. November DMAAR figures remain unverified.",
+    "sections": [
+      {
+        "title": "Local housing — Waukee and Johnston investment",
+        "body": "Business Record reported December 9 that two apartment communities totaling 540 units changed ownership on October 26: Alice Patricia in Waukee and Sterling Pointe in Johnston. Public records cited in the report put the Waukee sale near $50.44 million; the Johnston price was not reported. This is newly reported commercial transaction news, not a December closing or a measure of single-family appreciation. For clients comparing renting and buying, obtain actual current rents, concessions and ownership costs rather than inferring them from institutional investment activity.",
+        "links": [
+          [
+            "Business Record — December 9, 2026",
+            "https://www.businessrecord.com/suburban-apartments-sales-described-as-being-among-states-largest-multi-family-transactions/"
+          ]
+        ]
+      },
+      {
+        "title": "DMAAR — release watch",
+        "body": "The public archive still lists October as its latest month, and the latest monthly blog analysis located is dated November 16. No November release was verified before this edition. Use a current MLS snapshot for neighborhood-level advice; avoid calling October numbers new or treating the metro as a single price segment.",
+        "links": [
+          [
+            "DMAAR archive — checked December 10, 2026",
+            "https://www.dmaar.com/news/housing-stats/historical-monthly-housing-statistics"
+          ],
+          [
+            "DMAAR blog — checked December 10, 2026",
+            "https://www.dmaar.com/news/blog/"
+          ]
+        ]
+      },
+      {
+        "title": "Des Moines — Ingersoll and Drake development",
+        "body": "Business Record reported December 9 that Goldfinch Lofts at 3404 Ingersoll Avenue was nearing completion, with 28 apartments and ground-floor commercial space. One retail occupant was already operating. Separately, KCCI reported that council approved a zoning change at 2419 University Avenue allowing mixed uses, with a music venue among the proposed uses. The rezoning is not confirmation of an opening date. Buyers should evaluate actual access, parking and potential noise at relevant times; sellers should describe existing amenities separately from proposed ones.",
+        "links": [
+          [
+            "Business Record — December 9, 2026",
+            "https://www.businessrecord.com/from-mass-timber-experiment-to-expertise/"
+          ],
+          [
+            "KCCI — December 9, 2026",
+            "https://www.kcci.com/article/des-moines-could-soon-get-a-new-music-venue/74657062"
+          ]
+        ]
+      },
+      {
+        "title": "Financing — national daily rate update",
+        "body": "Mortgage News Daily's December 9 market commentary reports its top-tier 30-year fixed index at 7.33%, down 0.02 percentage points. The national benchmark is not a local quote or an APR. The same report notes that the Federal Reserve raised its policy rate by a quarter percentage point while mortgage pricing edged lower. Do not assume a policy-rate move translates directly into the same mortgage-rate move. Buyers should refresh lender quotes before committing to a payment; sellers should evaluate concessions against actual financing needs.",
+        "links": [
+          [
+            "Mortgage News Daily — December 9, 2026",
+            "https://www.mortgagenewsdaily.com/markets/mortgage-rates-12092026"
+          ]
+        ]
+      },
+      {
+        "title": "Iowa assistance and licensing watch",
+        "body": "The state homeownership bulletin index posted a holiday-closure notice on December 9. The linked document could not be retrieved, so specific closure dates are not confirmed here. Ask participating lenders to confirm reservation, review and funding deadlines for holiday closings. No new assistance eligibility change or real estate licensing rule was verified in this review.",
+        "links": [
+          [
+            "Iowa homeownership bulletins — December 9, 2026 notice",
+            "https://opportunityiowa.gov/housing/homeownership-programs/homeownership-resources/bulletins"
+          ],
+          [
+            "Iowa licensing rules — checked December 10, 2026",
+            "https://dial.iowa.gov/iowa-rules-laws"
+          ]
+        ]
+      }
+    ],
+    "lesson": {
+      "title": "Build a holiday closing critical path",
+      "body": "Take a hypothetical December 30 closing involving state down payment assistance. Work backward from funding and recording: confirm title availability, lender underwriting, assistance approval, appraisal, final walkthrough and the applicable Closing Disclosure waiting period. Ask each party for actual holiday hours and cutoff times. Identify the earliest deadline that could delay closing, assign an owner and add a buffer. Discuss any necessary contract extension with your broker before deadlines expire."
+    }
+  },
+  {
     "date": "2026-12-09",
     "summary": "West Des Moines and Urbandale supportive housing funding request, West Des Moines fire station investment, and fresh Iowa mortgage benchmarks. November DMAAR statistics remain unverified.",
     "sections": [
