@@ -1,5 +1,67 @@
 window.BRIEFS = [
   {
+    "date": "2026-12-11",
+    "summary": "Freddie Mac releases its weekly mortgage survey; Iowa approves homelessness-prevention funding and Des Moines schools report a projected budget gap. November DMAAR statistics remain unverified.",
+    "sections": [
+      {
+        "title": "Local housing — DMAAR release watch",
+        "body": "The public monthly archive still ends at October, and the latest blog analysis is dated November 16. No November release was verified. For weekend showings, compare active competition, recent pending contracts and price changes within the buyer’s actual price band. Do not infer local market direction from national headlines.",
+        "links": [
+          [
+            "DMAAR archive — checked December 11, 2026",
+            "https://www.dmaar.com/news/housing-stats/historical-monthly-housing-statistics"
+          ],
+          [
+            "DMAAR blog — checked December 11, 2026",
+            "https://www.dmaar.com/news/blog/"
+          ]
+        ]
+      },
+      {
+        "title": "Metro economy — school budgets and cultural investment",
+        "body": "Business Record reported December 9 that Des Moines Public Schools projects a $19.3 million shortfall for the 2027–28 school year, citing enrollment declines and operating costs among the pressures. Separately, Bravo Greater Des Moines announced just over $6 million in 2027 arts and cultural grants. These are separate budget developments, not evidence of a change in residential values. Refer relocating buyers to official district information for attendance boundaries and any future service changes; avoid speculating about school quality or property appreciation.",
+        "links": [
+          [
+            "Business Record — December 9, 2026 news roundup",
+            "https://www.businessrecord.com/news/paged-9/6755/"
+          ]
+        ]
+      },
+      {
+        "title": "Financing — new national weekly survey",
+        "body": "Freddie Mac’s December 10 survey reports a 30-year fixed average of 7.23%, versus 7.21% last week and 6.22% a year earlier. The 15-year average is 6.51%, versus 6.50% last week. These national conventional-loan benchmarks are not Iowa lender quotes. On a hypothetical $300,000 loan over 30 years, principal and interest at 7.23% is about $2,042 monthly, versus $1,841 at 6.22%, excluding taxes, insurance and other costs. Buyers should revisit payment ceilings with their lender; sellers should evaluate the affordability of competing listings rather than assuming rates will fall.",
+        "links": [
+          [
+            "Freddie Mac release — December 10, 2026",
+            "https://www.globenewswire.com/news-release/2026/12/10/3419518/0/en/mortgage-rates-remain-in-narrow-range-at-7-23.html"
+          ]
+        ]
+      },
+      {
+        "title": "Iowa housing assistance and regulation",
+        "body": "Business Record reported December 9 that the Iowa Finance Authority board approved $1.5 million for statewide homelessness prevention. This is not a new home-purchase down payment benefit. The homeownership bulletin index still lists December 9 as its latest notice; no newer purchase-assistance change or licensing rule was verified. Confirm buyer eligibility and funding directly with participating lenders. DIAL provides links to the current licensing statute and administrative rules, as well as the state rulemaking tracker.",
+        "links": [
+          [
+            "Business Record — December 9, 2026 news roundup",
+            "https://www.businessrecord.com/news/paged-9/6755/"
+          ],
+          [
+            "Iowa homeownership bulletins — checked December 11, 2026",
+            "https://opportunityiowa.gov/housing/homeownership-programs/homeownership-resources/bulletins"
+          ],
+          [
+            "DIAL rules and laws — checked December 11, 2026",
+            "https://dial.iowa.gov/iowa-rules-laws"
+          ]
+        ]
+      }
+    ],
+    "lesson": {
+      "title": "Translate a payment ceiling into a search ceiling",
+      "body": "Assume a buyer can allocate $2,000 monthly to principal and interest after separately budgeting taxes, insurance, HOA dues and mortgage insurance. At a hypothetical 7.23% fixed rate for 30 years, calculate the maximum principal using a mortgage calculator (approximately $294,000). Repeat at 7.73% (approximately $279,000). With 10% down, divide each loan amount by 0.90 to estimate the purchase-price ceiling. Ask the lender to verify actual qualification and property-specific costs. Use the exercise to explain rate sensitivity without forecasting rates."
+    }
+  },
+  {
     "date": "2026-12-10",
     "summary": "New reporting on Waukee and Johnston apartment sales, Ingersoll housing and Drake-area rezoning; national mortgage rates and an Iowa holiday processing notice. November DMAAR figures remain unverified.",
     "sections": [
