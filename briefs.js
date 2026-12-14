@@ -1,5 +1,77 @@
 window.BRIEFS = [
   {
+    "date": "2026-12-14",
+    "summary": "Waukee discusses its future tax levy and civic campus today; metro tourism secures a 2027 championship; Friday's national mortgage index declined. November DMAAR figures remain unverified.",
+    "sections": [
+      {
+        "title": "Local housing — DMAAR release watch",
+        "body": "The public monthly archive still ends at October 2026. No November release was verified this morning. For a Monday listing review, pull current active, pending and recently closed comparable properties in the relevant neighborhood and price range. Separate new construction from resale and avoid interpreting holiday-season changes in listing counts as a long-term trend.",
+        "links": [
+          [
+            "DMAAR monthly archive — checked December 14, 2026",
+            "https://www.dmaar.com/news/housing-stats/historical-monthly-housing-statistics"
+          ]
+        ]
+      },
+      {
+        "title": "Waukee — taxes and development agenda",
+        "body": "A December 12 agenda summary identifies the FY2028 tax levy, economic development action plan, civic campus construction management agreement and Corene Acres improvements as discussion topics at today's 5:30 p.m. council work session. No formal votes are scheduled. These are discussion items, not adopted tax rates or completed improvements. Buyers should verify parcel-specific taxes and any assessments; sellers should distinguish proposed improvements from existing amenities.",
+        "links": [
+          [
+            "Iowa Record agenda summary — December 12, 2026",
+            "https://iowarecord.org/waukee/meetings/2026-12-14-city-council-work-dec-14-2026-6cd78682-41eb-4c08-a88b-bf4e94c05a06"
+          ]
+        ]
+      },
+      {
+        "title": "Metro economy — tourism and amenities",
+        "body": "Business Record reported Friday that Greater Des Moines will host the USSSA youth baseball national all-state championship July 27–August 1, 2027, at six complexes including venues in Waukee, West Des Moines and Des Moines. Separately, the Des Moines Art Center will receive $105,000 to support free admission and programming in 2027. These are local tourism and amenity developments, not evidence of rising residential prices. Relocation clients may find the amenities useful; investors should not assume event-related rental income without checking local rules and actual demand.",
+        "links": [
+          [
+            "Business Record — December 11, 2026, championship",
+            "https://www.businessrecord.com/greater-des-moines-to-host-baseball-national-championship/"
+          ],
+          [
+            "Business Record — December 11, 2026, Art Center",
+            "https://www.businessrecord.com/des-moines-art-center-receiving-grant-to-support-free-admission-programming-in-2027/"
+          ]
+        ]
+      },
+      {
+        "title": "Financing — Friday national market close",
+        "body": "Mortgage News Daily's December 11 daily index recorded a 30-year fixed rate of 7.25%, down eight basis points, and a 15-year fixed rate of 6.87%, down seven basis points. These are national benchmarks, not Iowa quotes or Monday pricing. On a hypothetical $300,000 30-year loan, moving from 7.33% to 7.25% reduces monthly principal and interest by roughly $16. Buyers should obtain updated lender quotes rather than materially expanding their search on this movement alone. Sellers should continue comparing actual competing properties and lender-approved concessions.",
+        "links": [
+          [
+            "Mortgage News Daily — December 11, 2026",
+            "https://www.mortgagenewsdaily.com/markets/mortgage-rates-12112026"
+          ],
+          [
+            "Mortgage News Daily — daily index, December 11 observation",
+            "https://www.mortgagenewsdaily.com/mortgage-rates?rd=202609181224"
+          ]
+        ]
+      },
+      {
+        "title": "Iowa assistance and licensing watch",
+        "body": "The state homeownership bulletin index still lists December 9 as its latest notice, concerning holiday closures. No newer assistance bulletin or licensing change was verified. Confirm program funding, eligibility and holiday processing deadlines with participating lenders before committing to closing dates. Consult current state licensing rules and broker guidance for compliance questions.",
+        "links": [
+          [
+            "Iowa homeownership bulletins — checked December 14, 2026",
+            "https://opportunityiowa.gov/housing/homeownership-programs/homeownership-resources/bulletins"
+          ],
+          [
+            "DIAL licensing rules — checked December 14, 2026",
+            "https://dial.iowa.gov/iowa-rules-laws"
+          ]
+        ]
+      }
+    ],
+    "lesson": {
+      "title": "Audit new-construction property tax estimates",
+      "body": "Choose one vacant-lot or newly completed listing in Waukee and one comparable resale. Retrieve the assessor's parcel record, current assessed value and taxing district. Determine whether the displayed tax bill reflects land only or completed improvements. Ask the lender and assessor for a realistic completed-home estimate, including applicable exemptions and assessment timing. As a hypothetical sensitivity test, a $3,600 annual difference adds $300 per month to the buyer's budget. Document assumptions and avoid promising a future tax bill."
+    }
+  },
+  {
     "date": "2026-12-11",
     "summary": "Freddie Mac releases its weekly mortgage survey; Iowa approves homelessness-prevention funding and Des Moines schools report a projected budget gap. November DMAAR statistics remain unverified.",
     "sections": [
