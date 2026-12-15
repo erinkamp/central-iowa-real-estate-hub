@@ -1,5 +1,63 @@
 window.BRIEFS = [
   {
+    "date": "2026-12-15",
+    "summary": "Monday's national mortgage index held steady; Polk County considers a new events-center operator, and Iowa posts a new homeownership training bulletin. No new DMAAR release was verified.",
+    "sections": [
+      {
+        "title": "Local housing — DMAAR release watch",
+        "body": "No November DMAAR report was verified in the public archive this morning. Do not substitute national sales data for metro results. For a Clive or West Des Moines pricing consultation, compare the last 30 days of new pending contracts with active competition in the same property type and price band. Record the extraction date and sample size; small holiday-period samples can be misleading.",
+        "links": [
+          [
+            "DMAAR historical statistics — checked December 15, 2026",
+            "https://www.dmaar.com/news/housing-stats/historical-monthly-housing-statistics"
+          ]
+        ]
+      },
+      {
+        "title": "Greater Des Moines economy — downtown venue management",
+        "body": "Business Record reported December 14 that Polk County supervisors will consider selecting Legends Global to manage the Iowa Events Center in place of Oak View Group. An award would lead to contract negotiations; it is not a completed operator transition or an announcement of new construction. Downtown buyers and sellers should distinguish existing venue amenities from prospective operational changes. No residential price effect is established.",
+        "links": [
+          [
+            "Business Record — December 14, 2026 news roundup",
+            "https://www.businessrecord.com/news/paged-9/5200/"
+          ]
+        ]
+      },
+      {
+        "title": "Financing — Monday national rate update",
+        "body": "Mortgage News Daily's December 14 closing commentary reported its 30-year fixed benchmark unchanged at 7.25%. Its 15-year index was 6.87%; its 7/6 SOFR adjustable-rate index was 6.62%. These are national benchmarks, not Iowa quotes or APRs. Buyers comparing adjustable and fixed loans should obtain actual lender terms, including adjustment caps, margin and maximum payment. Sellers should evaluate financing contingencies and verified buyer qualification rather than assuming a lower initial rate guarantees affordability.",
+        "links": [
+          [
+            "Mortgage News Daily — December 14, 2026 commentary",
+            "https://www.mortgagenewsdaily.com/markets/mortgage-rates-12142026"
+          ],
+          [
+            "Mortgage News Daily — December 14 index",
+            "https://www.mortgagenewsdaily.com/mortgage-rates/mnd"
+          ]
+        ]
+      },
+      {
+        "title": "Iowa assistance and licensing — new training notice",
+        "body": "Iowa's homeownership bulletin index added a notice on December 14 about upcoming homeownership program and lender training webinars. The linked document could not be retrieved, so dates, registration details and any specific program changes are not confirmed. Ask participating lenders about upcoming training and current assistance eligibility before advising buyers. No new Iowa real estate licensing rule was verified; the state's licensing page remains a reference for the applicable code and administrative rules.",
+        "links": [
+          [
+            "Iowa homeownership bulletins — December 14, 2026 notice",
+            "https://opportunityiowa.gov/housing/homeownership-programs/homeownership-resources/bulletins"
+          ],
+          [
+            "DIAL licensing rules — checked December 15, 2026",
+            "https://dial.iowa.gov/iowa-rules-laws"
+          ]
+        ]
+      }
+    ],
+    "lesson": {
+      "title": "Stress-test an adjustable-rate mortgage",
+      "body": "Use a hypothetical $300,000 loan amortized over 30 years. Compare initial principal and interest at 6.62% with a fixed loan at 7.25% (approximately $1,920 versus $2,047 monthly). Then ask a lender to demonstrate the ARM's first adjustment and maximum permitted payment using actual caps, remaining balance and remaining term. Compare APR, points and cash to close as well. Do not assume the borrower can refinance before adjustment. Document the buyer's ability to tolerate the higher payment; these illustrative rates are not offers."
+    }
+  },
+  {
     "date": "2026-12-14",
     "summary": "Waukee discusses its future tax levy and civic campus today; metro tourism secures a 2027 championship; Friday's national mortgage index declined. November DMAAR figures remain unverified.",
     "sections": [
