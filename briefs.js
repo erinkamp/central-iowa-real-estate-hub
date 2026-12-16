@@ -1,5 +1,67 @@
 window.BRIEFS = [
   {
+    "date": "2026-12-16",
+    "summary": "Waukee development activity includes a subdivision and commercial site plans discussed December 15. National mortgage benchmarks edged down Tuesday; no new DMAAR release was verified.",
+    "sections": [
+      {
+        "title": "Local housing — DMAAR release watch",
+        "body": "The public monthly archive still ends at October 2026, whose summary was published November 16. November figures could not be verified. For a current Clive or West Des Moines client consultation, compare median days on market and price reductions among directly competing listings, separating resale from new construction. Do not extrapolate a metro trend from a small neighborhood sample.",
+        "links": [
+          [
+            "DMAAR archive — checked December 16, 2026",
+            "https://www.dmaar.com/news/housing-stats/historical-monthly-housing-statistics"
+          ],
+          [
+            "DMAAR October summary — November 16, 2026",
+            "https://www.dmaar.com/news/blog/"
+          ]
+        ]
+      },
+      {
+        "title": "Waukee development and economic activity",
+        "body": "The Iowa Record development tracker identifies December 15 as the latest discussion date for Morgan Plat 3, the Apple Project Morgan WKE.94 North Laydown site plan at 2995 W. Hickman Road, and the Financial Plus Credit Union site plan at 3005 Grand Prairie Parkway. The tracker labels the Apple site plan approved and the other two applications pending. These are secondary-source planning statuses, not confirmation of completed construction, housing delivery or new jobs. Verify official city records before advising on a specific parcel. Buyers should investigate adjacent land uses and construction access; sellers should avoid advertising proposed facilities as existing amenities.",
+        "links": [
+          [
+            "Iowa Record — Waukee development tracker, December 15, 2026 activity",
+            "https://iowarecord.org/waukee/development"
+          ]
+        ]
+      },
+      {
+        "title": "Financing — national daily benchmarks",
+        "body": "Mortgage News Daily recorded a 7.24% 30-year fixed benchmark on December 15, down one basis point. Its FHA and VA benchmarks were 6.85% and 6.86%, respectively. These are national indexes, not Iowa lender quotes or APRs. Compare actual loan estimates, mortgage insurance, funding fees where applicable and cash to close before recommending a financing structure. Sellers should assess documented qualification and contract terms rather than assuming one loan category is inherently preferable.",
+        "links": [
+          [
+            "Mortgage News Daily — December 15, 2026 index",
+            "https://www.mortgagenewsdaily.com/mortgage-rates"
+          ],
+          [
+            "Mortgage News Daily — December 15 commentary",
+            "https://www.mortgagenewsdaily.com/markets/mortgage-rates-12152026"
+          ]
+        ]
+      },
+      {
+        "title": "Iowa assistance and regulation",
+        "body": "The state homeownership bulletin index has no posting newer than December 14. No new licensing change was verified. Confirm assistance availability and lender processing schedules before agreeing to holiday-period closing deadlines. Iowa DIAL identifies Iowa Code 543B and administrative rules 193E as real estate licensing references and provides links to the legislative rulemaking tracker and agency-change subscriptions.",
+        "links": [
+          [
+            "Iowa homeownership bulletins — checked December 16, 2026",
+            "https://opportunityiowa.gov/housing/homeownership-programs/homeownership-resources/bulletins"
+          ],
+          [
+            "Iowa DIAL rules and laws — checked December 16, 2026",
+            "https://dial.iowa.gov/iowa-rules-laws"
+          ]
+        ]
+      }
+    ],
+    "lesson": {
+      "title": "Verify a development claim before marketing a property",
+      "body": "Select a listing near a proposed Waukee development. Locate the parcel and applicable planning documents, distinguish preliminary plat, final plat, site plan and construction status, and record the approval date and outstanding conditions. Ask city staff whether infrastructure or access improvements are funded and scheduled. Draft one factual listing sentence that distinguishes existing amenities from proposed improvements. Avoid promising completion dates or appreciation."
+    }
+  },
+  {
     "date": "2026-12-15",
     "summary": "Monday's national mortgage index held steady; Polk County considers a new events-center operator, and Iowa posts a new homeownership training bulletin. No new DMAAR release was verified.",
     "sections": [
