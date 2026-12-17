@@ -1,5 +1,83 @@
 window.BRIEFS = [
   {
+    "date": "2026-12-17",
+    "summary": "A new $41.2 million neighborhood financing initiative is the standout local development; Waukee's second Apple data center advances, and Wednesday's national mortgage benchmark rises slightly.",
+    "sections": [
+      {
+        "title": "Local housing and buyer assistance — NFC Phase 22",
+        "body": "Business Record reported December 16 that Neighborhood Finance Corporation launched a $41.2 million public-private initiative supporting purchases and home improvements within its Polk County lending territory. Eight local financial institutions are participating. NFC's own eligibility page identifies designated neighborhoods, including portions of West Des Moines and Urbandale, and offers address-level eligibility screening. The headline amount is aggregate initiative financing, not a grant pool available to every buyer. For buyers considering homes needing repairs, contact NFC before writing an offer to establish property eligibility, financing structure, repair requirements and closing timeline. Sellers should consider eligible financing options when marketing properties needing work, without promising approval.",
+        "links": [
+          [
+            "Business Record — December 16, 2026",
+            "https://www.businessrecord.com/nfc-partners-with-banks-governments-on-41-2m-neighborhood-investment-program/"
+          ],
+          [
+            "NFC Polk County eligibility — checked December 17, 2026",
+            "https://neighborhoodfinance.org/polk-county/"
+          ]
+        ]
+      },
+      {
+        "title": "DMAAR — monthly release watch",
+        "body": "The public historical archive still lists October 2026 as its most recent month. November figures remain unverified; no older numbers are presented as new. For a Clive pricing consultation, compare recent comparable closings with current competing listings and documented concessions, rather than relying on an unverified metro-wide trend.",
+        "links": [
+          [
+            "DMAAR archive — checked December 17, 2026",
+            "https://www.dmaar.com/news/housing-stats/historical-monthly-housing-statistics"
+          ]
+        ]
+      },
+      {
+        "title": "Waukee economy — Apple expansion update",
+        "body": "December 16 reporting confirms that the planning commission approved the final plat and site plan for Apple's proposed second data center, approximately 195,331 square feet near Hickman Road and Northwest 30th Street. City Council consideration is expected December 21; final council approval and construction timing are not established. This is a more specific confirmation of the planning activity reported yesterday. For nearby properties, investigate construction traffic and adjacent land uses; do not assume job creation or appreciation.",
+        "links": [
+          [
+            "Business Record — December 16, 2026",
+            "https://www.businessrecord.com/waukee-pz-oks-second-apple-data-center/"
+          ]
+        ]
+      },
+      {
+        "title": "Des Moines — supportive housing delay",
+        "body": "KCCI reported December 16 that financial and construction setbacks postponed the Starts Right Here Stay housing opening; its founder now targets February 1. Treat that as a target, not a guaranteed move-in date. This is a supportive housing project, not general for-sale inventory.",
+        "links": [
+          [
+            "KCCI — December 16, 2026",
+            "https://www.kcci.com/article/opening-delayed-again-for-starts-right-here-stay-housing-project-in-des-moines/74724549"
+          ]
+        ]
+      },
+      {
+        "title": "Financing — national benchmark",
+        "body": "Mortgage News Daily reported a 7.25% top-tier 30-year fixed benchmark on December 16, up one basis point. This is a national index, not a local lender quote or APR. Obtain updated loan estimates and confirm lock expiration before negotiating a closing extension. Sellers evaluating concessions should ask the buyer's lender whether the proposed credit is usable under the loan terms.",
+        "links": [
+          [
+            "Mortgage News Daily — December 16, 2026",
+            "https://www.mortgagenewsdaily.com/markets/mortgage-rates-12162026"
+          ]
+        ]
+      },
+      {
+        "title": "Iowa assistance and regulatory watch",
+        "body": "The state homeownership bulletin index still ends at December 14. No new real estate licensing change was verified in today's review. Confirm state program availability and processing deadlines directly with participating lenders; consult DIAL and broker guidance for compliance questions.",
+        "links": [
+          [
+            "Iowa homeownership bulletins — checked December 17, 2026",
+            "https://opportunityiowa.gov/housing/homeownership-programs/homeownership-resources/bulletins"
+          ],
+          [
+            "Iowa DIAL licensing rules — checked December 17, 2026",
+            "https://dial.iowa.gov/iowa-rules-laws"
+          ]
+        ]
+      }
+    ],
+    "lesson": {
+      "title": "Build an address-specific renovation financing checklist",
+      "body": "Choose a hypothetical listing needing roof or electrical work in West Des Moines or Des Moines. Check its address using NFC's eligibility locator. Ask a loan originator to explain eligible repairs, repayable versus forgivable financing, any occupancy conditions, contractor requirements, appraisal process and disbursement timing. Compare the buyer's cash to close and post-closing obligations against a conventional purchase with separately funded repairs. Draft an offer timeline with lender-confirmed milestones and avoid promising assistance until eligibility is established."
+    }
+  },
+  {
     "date": "2026-12-16",
     "summary": "Waukee development activity includes a subdivision and commercial site plans discussed December 15. National mortgage benchmarks edged down Tuesday; no new DMAAR release was verified.",
     "sections": [
