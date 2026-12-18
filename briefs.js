@@ -1,5 +1,63 @@
 window.BRIEFS = [
   {
+    "date": "2026-12-18",
+    "summary": "November DMAAR figures are now verified: 838 closings and a $299,000 median sale price. National 30-year mortgage rates eased to 7.15%.",
+    "sections": [
+      {
+        "title": "Local housing — November DMAAR release verified",
+        "body": "DMAAR published its November summary December 16; this is the first verification in this briefing series. The association reports 4,599 active listings, 838 closed sales, 771 pending sales, a $299,000 median sale price and 67 days on market. October had 4,869 active listings, 1,059 closings, 937 pendings and a $307,000 median. November closings were down about 21% from October and 27% from a year earlier. The release contains an inconsistent year label in its median-price comparison and an inventory percentage that does not reconcile with the raw counts; those comparisons are omitted. Buyers may have more negotiating opportunities on individual listings; sellers should examine current competition in their specific Clive, Waukee or West Des Moines price band. A metro median is not a measure of an individual home's appreciation.",
+        "links": [
+          [
+            "DMAAR — December 16, 2026",
+            "https://www.dmaar.com/news/blog/des-moines-metro-housing-market-continues-to-offer-opportunities-for-buyers-as-year-end-approaches"
+          ]
+        ]
+      },
+      {
+        "title": "Metro development and economy — commercial land transactions",
+        "body": "Business Record reported December 16 that Casey's acquired land in Ankeny and DeSoto, citing county property records. A land acquisition is not confirmation of a store opening or construction schedule. For nearby residential clients, check zoning, access and approved site plans before making claims about future amenities or traffic.",
+        "links": [
+          [
+            "Business Record real estate coverage — December 16, 2026",
+            "https://www.businessrecord.com/category/real-estate-development/"
+          ]
+        ]
+      },
+      {
+        "title": "National financing — weekly Freddie Mac survey",
+        "body": "The December 17 survey puts the national 30-year fixed average at 7.15%, versus 7.23% last week and 6.21% a year earlier. The 15-year average rose from 6.51% to 6.55%. These are national benchmarks, not Iowa quotes or APRs. Buyers should request updated loan estimates; sellers can compare a lender-approved closing credit with a price reduction rather than assuming a small rate decline will restore affordability.",
+        "links": [
+          [
+            "Freddie Mac release — December 17, 2026",
+            "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html"
+          ]
+        ]
+      },
+      {
+        "title": "Iowa buyer assistance and regulatory watch",
+        "body": "No newer homeownership bulletin than December 14 was identified. Existing assistance terms effective November 2 include second mortgages of up to 3% ($10,000 cap) or 5% ($15,000 cap), subject to eligibility and the lower of price or appraisal. These are repayable, not grants; repayment is triggered by sale, refinance or payoff of the first mortgage. No newly dated licensing change was verified. DIAL's current commission page identifies Iowa Code 543B and administrative rules 481 beginning at chapter 2001; use that official reference rather than relying on older rule numbering.",
+        "links": [
+          [
+            "Iowa assistance program update — September 17, 2026; effective November 2",
+            "https://opportunityiowa.gov/housing/homeownership-programs/down-payment-and-closing-costs-programs"
+          ],
+          [
+            "Iowa bulletin index — checked December 18, 2026",
+            "https://opportunityiowa.gov/housing/homeownership-programs/homeownership-resources/bulletins"
+          ],
+          [
+            "DIAL Real Estate Commission — checked December 18, 2026",
+            "https://dial.iowa.gov/about-dial/boards-and-commissions/real-estate-commission"
+          ]
+        ]
+      }
+    ],
+    "lesson": {
+      "title": "Turn the November release into a neighborhood pricing audit",
+      "body": "Select a hypothetical $300,000 resale in Clive. Pull active, pending and closed comparables for the same property type and price band, using consistent geographic boundaries. Record sample sizes, median days on market, price reductions and documented concessions. Compare the local sample with DMAAR's metro figures without treating the metro median as a comparable sale. Prepare two seller strategies: competitive initial pricing and a scheduled review after two weeks of market feedback. Explain what evidence would justify a change."
+    }
+  },
+  {
     "date": "2026-12-17",
     "summary": "A new $41.2 million neighborhood financing initiative is the standout local development; Waukee's second Apple data center advances, and Wednesday's national mortgage benchmark rises slightly.",
     "sections": [
